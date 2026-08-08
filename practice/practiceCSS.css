@@ -1,0 +1,117 @@
+ /*
+ mndn websites;
+ color:blue;
+ background-color:blue;
+ rgb min 0 hota hai and max 255;
+ id selector #id{};
+ text allign =property--->used [centre,left,right];
+ text-decoration= property [for the line under the(underline,linethrough,none)]and their attributes;
+ font-weight=for the boldness,intensity;
+ font-family(for different fonts);
+ font-size in (px);
+ line-height(for spacing of hiight of spaces bw lines );
+ text-transform=(uppercase,lowecase and capatalize,none);
+ width,height;
+ border-->border-color,border-width;border-style(solid,dotted,dashed);
+ border-radius;
+ if height and width of border is same and we set the border radius as 50%,then a circle will formed
+ padding-left;explore it
+ margin-top;explore it//it means that it add extra space
+ 
+
+ */
+ 
+ #firstButton   {
+   font-weight: 800;
+   border-style: dotted;
+   border:5px,solid,black;
+   padding: 25px;
+    background-color: maroon;
+    height: 100px;
+    width: 100px;
+    border-radius: 100px;
+   
+ }
+
+ #firstDiv{
+    background-color: lightblue;
+    text-decoration:darksalmon underline;
+ }
+
+ .heads{
+    color: blueviolet;
+    background-color: aliceblue;
+    text-align: center; 
+ }
+ p{
+    background-color: beige;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    font-size: 25px;
+    line-height: 80px;
+    line-width: 120px;
+    
+ }
+ h1{
+   text-transform: capitalize;
+ }
+ 
+ p{
+   border-style: solid;
+border: 50px;
+ border-color: rgb(35, 24, 2);
+ }
+ #abcde{
+   text-align: center;
+   font-size: 100px;
+   font-family: 'Times New Roman', Times, serif;
+   color: rgb(136, 86, 50);
+   margin-bottom: 120px;
+   background-color: rgb(48, 3, 3);
+   border: 10px solid rgb(57, 10, 10);
+  padding: 200px;
+   text-transform: capitalize;
+   
+ }
+ #ps3{
+   text-align: center;
+   height: 100px;
+   width: 100;
+   font-size: 100px;
+   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   text-decoration:underline;
+   text-transform: capitalize;
+   color: rgb(39, 50, 39);
+   background-color: darkgreen;
+   border: 10px;
+   border-radius: 25px;
+   padding: 100px;
+ }
+ h4{
+  size: 150px;
+  font-size: 100px;
+  font-style: italic;
+  font-weight: 600;
+  text-align: right;
+  text-decoration: dashed;
+  border: 30px,dashed,black;
+  padding: 100px;
+ }
+ div{
+  color: orange;
+  height:80px;
+  background-color: maroon;
+  
+ }
+ a{
+  font-size: 30px;
+  text-decoration: none;
+  margin-right: 400px;
+ }
+ input{
+  height: 25px;
+  width: 255px;
+ }
+ body{
+  background-color:darkmagenta;
+ }
